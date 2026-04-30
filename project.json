@@ -1,0 +1,27 @@
+{
+  "overview": "A professional dark-themed dashboard that analyzes product reviews using simulated NLP/AI — enter a product name to get sentiment analysis, pros/cons, an AI rating out of 10, and a price comparison across platforms.",
+  "features": [
+    "Product search bar with demo data for iPhone 15 128GB",
+    "AI Review Summary card with readable sentiment-driven paragraph",
+    "Sentiment donut chart — Positive / Negative / Neutral breakdown",
+    "Pros & Cons cards from review analysis",
+    "AI Rating out of 10 with Worth Buying badge",
+    "Price comparison table (Amazon, Flipkart, Croma) with best deal highlight",
+    "Platform-wise rating bar chart",
+    "Review Authenticity Score indicator",
+    "Final Recommendation section",
+    "Fully responsive dark-themed dashboard"
+  ],
+  "category": "analytics-ai",
+  "tags": [
+    "review-analysis",
+    "nlp",
+    "sentiment-analysis",
+    "price-comparison",
+    "dashboard",
+    "recharts",
+    "dark-theme",
+    "academic-project"
+  ],
+  "last_updated": "2026-04-30T04:04:27.548Z"
+}
